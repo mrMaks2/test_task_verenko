@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+SQLAlchemy
+aiosqlite
+pydantic
+python-dotenv

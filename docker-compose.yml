@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    container_name: mini_crm_app
+    ports:
+      - "8000:8000"
+    # Если хочешь, чтобы sqlite-файл сохранялся вне контейнера:
+    volumes:
+      - ./mini_crm.db:/code/mini_crm.db
+    restart: unless-stopped
